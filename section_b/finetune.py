@@ -18,7 +18,7 @@ def main():
     model=get_peft_model(model,LoraConfig(r=32,lora_alpha=32,target_modules=["q_proj","k_proj","v_proj","o_proj","gate_proj","up_proj","down_proj"],lora_dropout=.05,bias="none",task_type="CAUSAL_LM"))
     def tokenise(row):
         text=f"{SYSTEM}\nJob post:\n{row['input']}\nJSON:\n{json.dumps(row['output'],separators=(',',':'))}"
-        out=tokenizer(text,truncation=True,max_length=512); out["labels"]=out["input_ids"].copy(); return out
+        out=tokenizer(text,truncation=True,padding="max_length",max_length=512); out["labels"]=out["input_ids"].copy(); return out
     train=load(a.train).map(tokenise,remove_columns=["id","input","output"]); valid=load(a.valid).map(tokenise,remove_columns=["id","input","output"])
     args=TrainingArguments(output_dir=a.out,num_train_epochs=3,learning_rate=2e-4,per_device_train_batch_size=4,per_device_eval_batch_size=4,gradient_accumulation_steps=8,fp16=True,bf16=False,logging_steps=10,eval_strategy="steps",eval_steps=50,save_strategy="steps",save_steps=50,load_best_model_at_end=True,report_to="none")
     trainer=Trainer(model=model,args=args,train_dataset=train,eval_dataset=valid,data_collator=DataCollatorForLanguageModeling(tokenizer,mlm=False)); trainer.train()
