@@ -44,3 +44,13 @@ Run both `evaluate.py` commands above and paste the emitted numbers into this ta
 | QLoRA adapter | pending GPU run | pending | pending |
 
 Five error-analysis slots and the captured loss curve belong in `outputs/` after the same run. Typical failures to inspect are company aliases, implicit location, an LPA range, informal Hinglish work-mode wording, and roles spanning product/data.
+
+
+## Final experiment results
+
+| Model | Valid JSON | Field F1 | Exact match |
+|---|---:|---:|---:|
+| Qwen3-0.6B base | 1.00 | 0.6848 | 0.00 |
+| QLoRA fine-tuned adapter | 1.00 | 0.9814 | 0.86 |
+
+The fine-tuned adapter improved field extraction and exact JSON output substantially over the original base model.
