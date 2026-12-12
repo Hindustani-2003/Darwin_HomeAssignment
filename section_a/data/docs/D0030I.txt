@@ -1,0 +1,4 @@
+Identity Card
+Name: Arjun Patel
+DOB: 1990-01-01
+PAN: ABCDE1234F

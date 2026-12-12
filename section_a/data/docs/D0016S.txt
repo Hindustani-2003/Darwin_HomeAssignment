@@ -1,0 +1,4 @@
+Salary Slip
+Name: Meera Joshi
+DOB: 1996-05-17
+Monthly Salary: INR 60000

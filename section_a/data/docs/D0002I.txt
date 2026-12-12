@@ -1,0 +1,4 @@
+ID Card
+Name: Priya Sharma
+DOB: 1982-03-03
+PAN: ABCDE1234F

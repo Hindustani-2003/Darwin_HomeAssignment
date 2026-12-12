@@ -1,0 +1,7 @@
+{
+  "answer_accuracy": 1.0,
+  "correct_abstained_answers": 2,
+  "sub_agent_accuracy": 1.0,
+  "tool_choice_accuracy": 1.0,
+  "citation_accuracy": 1.0
+}

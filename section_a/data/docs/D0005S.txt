@@ -1,0 +1,4 @@
+Salary Slip
+Naam: Vikram Singh
+DOB: 1985-06-06
+Monthly Salary: INR 40000

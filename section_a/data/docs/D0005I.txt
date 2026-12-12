@@ -1,0 +1,4 @@
+ID Card
+Name: Vikram Singh
+DOB: 1985-06-06
+PAN: ABCDE1234F

@@ -1,0 +1,4 @@
+Aadhaar Card
+Name: Arjun Patel
+DOB: 1987-08-08
+Aadhaar: 1234 5678 9012

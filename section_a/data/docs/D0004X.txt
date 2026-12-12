@@ -1,0 +1,4 @@
+Salary Slip
+Name: Neha Gupta
+DOB: 1985-05-05
+Monthly Salary: INR 80000

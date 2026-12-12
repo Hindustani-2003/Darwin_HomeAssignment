@@ -1,0 +1,4 @@
+Salary Slip
+Name: Rohan Iyer
+DOB: 1981-08-20
+Monthly Salary: INR 60000
